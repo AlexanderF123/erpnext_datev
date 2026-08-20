@@ -236,3 +236,153 @@ msgstr "Wird als Gegenkontonummer für Eröffnungsbuchungen verwendet"
 msgid "{} was not sent to DATEV because no attachments have been found."
 msgstr "{} wurde nicht an DATEV gesendet weil keine Anhänge gefunden wurden."
 
+
+msgid "DATEV Import"
+msgstr "DATEV-Import"
+
+msgid "DATEV File"
+msgstr "DATEV-Datei"
+
+msgid "The file as it came out of DATEV. Read as Windows ANSI, the encoding DATEV writes."
+msgstr "Die Datei, wie sie aus DATEV kam. Wird als Windows-ANSI gelesen, der Zeichensatz, den DATEV schreibt."
+
+msgid "What The File Says"
+msgstr "Was die Datei sagt"
+
+msgid "Data Category"
+msgstr "Datenkategorie"
+
+msgid "Format Version"
+msgstr "Formatversion"
+
+msgid "How many digits an account number has in this file. Read from the header, not assumed."
+msgstr "Wie viele Stellen eine Kontonummer in dieser Datei hat. Aus dem Kopfsatz gelesen, nicht angenommen."
+
+msgid "Fiscal Year Start"
+msgstr "Wirtschaftsjahresbeginn"
+
+msgid "Locked In DATEV"
+msgstr "In DATEV festgeschrieben"
+
+msgid "The practice had already committed this batch when it was exported."
+msgstr "Die Kanzlei hatte diesen Stapel beim Export bereits festgeschrieben."
+
+msgid "Check Protocol"
+msgstr "Prüfprotokoll"
+
+msgid "Findings"
+msgstr "Auffälligkeiten"
+
+msgid "Blocking"
+msgstr "Blockierend"
+
+msgid "A blocking finding has to be resolved before the file can be taken over."
+msgstr "Eine blockierende Auffälligkeit muss geklärt sein, bevor die Datei übernommen werden kann."
+
+msgid "Taken Over"
+msgstr "Übernommen"
+
+msgid "Posting Batch"
+msgstr "Buchungsstapel"
+
+msgid "Check File"
+msgstr "Datei prüfen"
+
+msgid "Take Over"
+msgstr "Übernehmen"
+
+msgid "Take Back"
+msgstr "Zurücknehmen"
+
+msgid "Reading ..."
+msgstr "Wird gelesen ..."
+
+msgid "Taking over ..."
+msgstr "Wird übernommen ..."
+
+msgid "Taking back ..."
+msgstr "Wird zurückgenommen ..."
+
+msgid "{0} findings have to be resolved before this file can be taken over."
+msgstr "{0} Auffälligkeiten müssen geklärt sein, bevor diese Datei übernommen werden kann."
+
+msgid "Nothing open. {0} rows are ready to be taken over."
+msgstr "Nichts offen. {0} Zeilen können übernommen werden."
+
+msgid "Take the whole import back, including the batch it created?"
+msgstr "Den gesamten Import zurücknehmen, einschliesslich des erzeugten Stapels?"
+
+msgid "This file is empty."
+msgstr "Diese Datei ist leer."
+
+msgid "The file is no longer there."
+msgstr "Die Datei ist nicht mehr vorhanden."
+
+msgid "Check the file first."
+msgstr "Die Datei zuerst prüfen."
+
+msgid "Not Checked Yet"
+msgstr "Noch nicht geprüft"
+
+msgid "{0} findings have to be resolved first."
+msgstr "{0} Auffälligkeiten müssen zuerst geklärt werden."
+
+msgid "Findings Open"
+msgstr "Auffälligkeiten offen"
+
+msgid "{0} can be checked but not taken over yet."
+msgstr "{0} kann geprüft, aber noch nicht übernommen werden."
+
+msgid "Not Supported"
+msgstr "Nicht unterstützt"
+
+msgid "Nothing to take back."
+msgstr "Es gibt nichts zurückzunehmen."
+
+msgid "Not Imported"
+msgstr "Nicht importiert"
+
+msgid "{0} has been posted. A posted batch is corrected by a general reversal."
+msgstr "{0} ist gebucht. Ein gebuchter Stapel wird durch eine Generalumkehr korrigiert."
+
+msgid "Already Posted"
+msgstr "Bereits gebucht"
+
+msgid "Take the import back before deleting it, so that what it created goes with it."
+msgstr "Den Import zurücknehmen, bevor er gelöscht wird, damit das Erzeugte mitgeht."
+
+msgid "Import Still Stands"
+msgstr "Import besteht noch"
+
+msgid "Importing a transaction batch needs the Bookkeeping module of erpnext_germany."
+msgstr "Für den Import eines Buchungsstapels wird das Modul Buchführung aus erpnext_germany benötigt."
+
+msgid "Module Missing"
+msgstr "Modul fehlt"
+
+msgid "From DATEV: {0}"
+msgstr "Aus DATEV: {0}"
+
+msgid "No fiscal year covers {0}."
+msgstr "Kein Wirtschaftsjahr umfasst {0}."
+
+msgid "This is not an amount."
+msgstr "Das ist kein Betrag."
+
+msgid "Neither S nor H, so the side is unknown."
+msgstr "Weder S noch H, die Seite ist damit unbekannt."
+
+msgid "This is not a booking date."
+msgstr "Das ist kein Belegdatum."
+
+msgid "No account number."
+msgstr "Keine Kontonummer."
+
+msgid "{0} is not an account of this company."
+msgstr "{0} ist kein Konto dieser Gesellschaft."
+
+msgid "{0} is not an account of this company. Create it first."
+msgstr "{0} ist kein Konto dieser Gesellschaft. Bitte zuerst anlegen."
+
+msgid "Tax key {0} is not set up here."
+msgstr "Steuerschlüssel {0} ist hier nicht eingerichtet."

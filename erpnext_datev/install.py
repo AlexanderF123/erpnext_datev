@@ -19,4 +19,22 @@ def make_custom_fields():
 		]
 	}
 
+	# Where the Bookkeeping module is installed, an imported batch says so on
+	# itself. Origin is not a note in a comment field: it is how the import
+	# finds what it created when it is taken back, and how anybody reading the
+	# batch six months later knows it was not typed here.
+	if frappe.db.exists("DocType", "Posting Batch"):
+		custom_fields["Posting Batch"] = [
+			dict(
+				fieldname="datev_import",
+				label="DATEV Import",
+				fieldtype="Link",
+				options="DATEV Import",
+				insert_after="title",
+				read_only=1,
+				no_copy=1,
+				translatable=0,
+			)
+		]
+
 	create_custom_fields(custom_fields)
